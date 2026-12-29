@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Googlr — a lightweight independent search homepage demo.">
+  <title>Googlr — Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav aria-label="Main navigation">
+      <a class="active" href="index.html">Search</a>
+      <a href="https://duckduckgo.com/?iax=images&ia=images" target="_blank" rel="noopener">Images</a>
+    </nav>
+    <div class="top-actions">
+      <a href="https://duckduckgo.com/" target="_blank" rel="noopener">Privacy search</a>
+      <button class="avatar" type="button" aria-label="About this demo" id="aboutButton">G</button>
+    </div>
+  </header>
+  <main class="home">
+    <div class="brand" aria-label="Googlr">Goog<span>l</span>r</div>
+    <p class="tagline">A simple place to start searching.</p>
+    <form class="search-form" id="searchForm" role="search">
+      <span class="search-icon" aria-hidden="true">⌕</span>
+      <input id="query" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search the web" aria-label="Search the web" required>
+      <button class="clear-button" id="clearButton" type="button" aria-label="Clear search">×</button>
+      <button class="submit-icon" type="submit" aria-label="Search">➜</button>
+    </form>
+    <div class="actions">
+      <button type="submit" form="searchForm">Search Googlr</button>
+      <button type="button" id="luckyButton">I'm feeling curious</button>
+    </div>
+    <p class="powered">Independent demo · Search results open on DuckDuckGo</p>
+  </main>
+  <footer class="footer">
+    <div class="region">United Kingdom</div>
+    <div class="footer-bottom">
+      <span>Googlr is an independent demonstration project and is not affiliated with Google.</span>
+      <div><a href="privacy.html">Privacy</a><a href="about.html">About</a><a href="reference.html">Visual reference</a></div>
+    </div>
+  </footer>
+  <dialog id="aboutDialog">
+    <button class="dialog-close" id="closeAbout" aria-label="Close">×</button>
+    <h2>About Googlr</h2>
+    <p>This is an independent search homepage demo. It sends searches to DuckDuckGo and does not collect or store your search history.</p>
+    <p><a href="reference.html">Open the Google-style visual reference</a></p>
+  </dialog>
+  <section class="consent" id="consentPanel" aria-label="Privacy choices" hidden>
+    <div class="consent-card">
+      <div class="consent-brand">Googlr</div>
+      <h1>Choose your privacy settings</h1>
+      <p>This independent demo uses only essential browser storage to remember your consent choice. Searches are opened on DuckDuckGo; this site does not receive or store your search terms.</p>
+      <p>You can accept or reject optional local preferences. There are no advertising or analytics trackers in this demo.</p>
+      <div class="consent-actions">
+        <button class="primary" id="acceptConsent">Accept</button>
+        <button id="rejectConsent">Reject optional</button>
+        <button class="text-button" id="moreConsent">More options</button>
+      </div>
+      <div class="consent-more" id="consentMore" hidden>
+        <label><input type="checkbox" checked disabled> Essential preference storage (always on)</label>
+        <p class="small">Your choice is stored in this browser only.</p>
+      </div>
+      <div class="consent-links"><a href="privacy.html">Privacy</a><a href="about.html">About</a></div>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
